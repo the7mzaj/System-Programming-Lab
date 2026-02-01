@@ -1,0 +1,7 @@
+read_set SETA, 0, 48, 127, 48, 12, -1
+read_set SETB, 12, 5, 99, -1
+intersect_set SETA, SETB, SETC
+print_set SETA
+print_set SETB
+print_set SETC
+stop
